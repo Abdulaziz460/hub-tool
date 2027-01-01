@@ -96,3 +96,5 @@ require (
 	gopkg.in/fatih/pool.v2 v2.0.0 // indirect
 	gopkg.in/gorethink/gorethink.v3 v3.0.5 // indirect
 )
+
+replace golang.org/x/crypto v0.14.0 => patch.socket.dev/gopatch/88148147-8be6-4484-b27c-7f0be2cd4598 v0.14.0-socketpatch.1
